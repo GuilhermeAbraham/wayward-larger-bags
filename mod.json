@@ -1,0 +1,11 @@
+{
+	"name": "Larger Bags",
+	"description": "Overwrite the weight capacity of bags and backpacks",
+	"version": "1.0.0",
+	"author": "Guilherme",
+	"file": "out/Mod",
+	"waywardVersion": "2.15.1-beta",
+	"multiplayer": "compatible",
+	"allowUnlockingMilestones": true,
+	"unloadable": false
+}
